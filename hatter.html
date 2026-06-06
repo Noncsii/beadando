@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <title>Háttér</title>
+    <style> 
+        .kep-div {
+            width: 300px;
+            height: 200px;
+            background-size: cover;
+            background-position: center;
+            cursor: pointer;
+            border: 2px solid #000;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="kontener"></div>
+
+    <script>
+        function createDiv() {
+            
+            const Div = document.createElement("div");
+            div.classList.add("kep-div");
+
+            
+            const eredetiKep = "url('https://picsum.photos')";
+            const masikKep = "url('https://picsum.photos')";
+
+            
+            div.style.backgroundImage = eredetiKep;
+
+            
+            div.addEventListener("click", function() {
+                div.style.backgroundImage = masikKep;
+
+                
+                setTimeout(function() {
+                    div.style.backgroundImage = eredetiKep;
+                }, 2000);
+            });
+
+            return div;
+        }
+
+        
+        const tesztDiv = createDiv();
+        document.getElementById("kontener").appendChild(tesztDiv);
+    </script>
+</body>
+</html>
